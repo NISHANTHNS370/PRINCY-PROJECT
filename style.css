@@ -1,0 +1,157 @@
+:root{--navy:#0a416b;--line:#d5d9e2;--bg: #f8f8fc }
+*{box-sizing:border-box}
+body{
+    margin:0;
+    background-image: url("https://images.wallpaperscraft.com/image/single/clouds_sky_shroud_115055_1920x1080.jpg");
+    color:#171a20;
+    font:16px/1.5 Lato,Arial,sans-serif;
+}
+h1,h2,h3,b,.card b{
+    font-family:Archivo,Arial,sans-serif
+}
+h1{
+    color:var(--navy)
+    ;margin:0
+}h2{
+    font-size:1.2rem
+}
+a{
+    color:var(--navy);
+    text-decoration:none
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;gap:12px;
+    padding:12px 24px;
+    background:#fff;
+    border-bottom:1px solid var(--line)
+}
+main{
+    max-width:1400px;
+    margin:auto;
+    padding:28px 16px 100px
+}
+.hero{
+    text-align:center;
+    
+    background-color: #f4f7f5;
+    background-image: url(https://www.jayagc.org/image/logo/trustLogo.png),url(https://www.jayagc.org/image/logo/Excellence.png);
+    background-repeat: no-repeat;
+     background-position: 5%,95%;
+     background-size: 150px 150px;
+    border:1px solid var(--line);
+    border-top:5px solid var(--navy);
+    border-radius:14px;padding:24px;
+    margin-bottom:24px
+}
+    
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+    gap:14px;
+
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+
+}
+.card{
+    background: linear-gradient(90deg, #e0e0eb, #e7f2ed);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:18px;
+    transition: transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s cubic-bezier(.2,.7,.3,1);
+    cursor: pointer;
+    
+}
+
+.card:hover{
+    border-color:var(--navy);
+     transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(16, 15, 15, 0.844);
+}
+
+.card>a{display:block;color:inherit;min-height:60px}.card small{display:block;color:#555;margin-top:5px
+}
+
+.row{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    flex-wrap:wrap
+}
+.between{
+    justify-content:space-between;
+    margin-top:16px
+}
+
+button,select,input{
+    font:inherit;
+    padding:7px 14px;
+    border:1px solid var(--line);border-radius:7px;
+    background:#fff;
+    cursor:pointer
+}
+input{display:block;
+    width:100%;
+    cursor:text
+}
+label{
+    display:block;
+    margin-bottom:10px
+}
+:focus-visible{
+    outline:3px solid #4a90d9
+}
+.primary{
+    background:var(--navy)
+    ;color:#fff
+}
+    .danger{color:#a80025
+}
+.fab{position:fixed;
+    right:28px;
+    bottom:28px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:var(--navy);
+    color:#fff;
+    font-size:28px;
+    padding:0
+}
+.info{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid var(--line);padding:8px;text-align:center}th{background:#f0f1f6;font-size:.9rem}
+td.good{color:#08723f}td.bad{color:#a80025}
+.tick{margin:2px;padding:2px 10px}.tick.good{background:#d8f3e3;border-color:#08723f}.tick.bad{background:#fddcdc;border-color:#a80025}
+.savebar{position:sticky;bottom:0;display:flex;justify-content:flex-end;gap:12px;align-items:center;padding:12px 0;background:var(--bg)}
+dialog{border:0;border-radius:12px;padding:24px;width:min(420px,92vw)}dialog::backdrop{background:#0006}dialog .row{justify-content:flex-end}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#171a20;color:#fff;padding:10px 18px;border-radius:8px;z-index:9}
+#print{display:none}
+@page{size:A4 portrait;margin:12mm}
+@media print{
+header,main,.toast,dialog{display:none!important}body{background:#fff;font-size:11pt}#print{display:block}
+.scroll{overflow:visible}.sheet{break-after:page;background:none}.sheet:last-child{break-after:auto}
+.sheet>*>tr>td{border:0;padding:0}.sheet h1{text-align:center;font-size:16pt;color:#000}.sheet h2{font-size:12pt}
+.meta,.sign{display:flex;justify-content:space-between}
+.sheet table th,.sheet table td{border:1px solid #000;padding:4px;font-size:9pt;color:#000}
+tr{break-inside:avoid}thead{display:table-header-group}tfoot{display:table-footer-group}
+.sign{padding-top:20mm}}
+
+
+.ns{
+    background-color: auto;
+    text-align: center;
+    padding: 2px;
+    background-image: url("https://png.pngtree.com/png-vector/20220518/ourmid/pngtree-initial-ns-alphabet-logo-design-template-vector-png-image_4641881.png");
+    background-repeat: no-repeat;
+    background-position: 68% ;
+    background-size: 80px 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+.ns:hover{
+     text-shadow:
+    0 0 5px #0ff,
+    0 0 10px #0ff,
+    0 0 20px #0ff,
+    0 0 40px #0ff;
+}
